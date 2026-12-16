@@ -37,6 +37,8 @@ npm run match
 npm run prepare
 ```
 
+`npm test` runs syntax and submission-label checks locally without installing browser dependencies, reading a profile, opening a browser, or contacting a job site. A control labelled **Review and submit** also stops for manual review.
+
 `npm run discover`, `npm run verify`, and `npm run prepare` each use at most one Browserbase session per invocation. Matching is local and uses no Browserbase session.
 
 ## Workflow

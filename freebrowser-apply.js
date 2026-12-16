@@ -9,8 +9,7 @@ const rules = JSON.parse(fs.readFileSync("./job-rules.json", "utf8"));
 const queue = JSON.parse(fs.readFileSync("./job-queue.json", "utf8"));
 
 const NEVER_FILL = /password|passcode|otp|one[- ]time|verification|captcha|security code|resume|cv upload|cover letter|signature/i;
-const FINAL_RE = /^(submit|submit application|send application|finish application|complete application|apply now|send my application)$/i;
-const NEXT_RE = /^(next|continue|continue application|save and continue|next step|review application|review and submit|proceed|go to next|save & continue)$/i;
+const { FINAL_RE, NEXT_RE } = require("./application-controls");
 const APPLY_RE = /^(apply|apply now|apply for this job|start application|easy apply)$/i;
 const GATE_RE = /^(sign in|log in|login|register|sign up|create account|create your account)$/i;
 
